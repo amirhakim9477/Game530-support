@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@700;900&display=swap');
+
+@layer base {
+  :root {
+    --background: 228 15% 14%;
+    --foreground: 210 20% 90%;
+
+    --card: 228 15% 18%;
+    --card-foreground: 210 20% 90%;
+
+    --popover: 228 15% 16%;
+    --popover-foreground: 210 20% 90%;
+
+    --primary: 45 100% 55%;
+    --primary-foreground: 228 15% 10%;
+
+    --secondary: 228 12% 22%;
+    --secondary-foreground: 210 20% 85%;
+
+    --muted: 228 12% 20%;
+    --muted-foreground: 215 15% 55%;
+
+    --accent: 228 15% 25%;
+    --accent-foreground: 210 20% 90%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 228 12% 24%;
+    --input: 228 12% 24%;
+    --ring: 45 100% 55%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 228 15% 12%;
+    --sidebar-foreground: 210 15% 65%;
+    --sidebar-primary: 45 100% 55%;
+    --sidebar-primary-foreground: 228 15% 10%;
+    --sidebar-accent: 228 15% 18%;
+    --sidebar-accent-foreground: 210 20% 90%;
+    --sidebar-border: 228 12% 20%;
+    --sidebar-ring: 45 100% 55%;
+
+    --game-card-hover: 45 100% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Inter', sans-serif;
+  }
+}
